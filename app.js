@@ -28,6 +28,7 @@
   const HABIT_TYPES = [
     { id: 'dead-hang', name: 'Dead Hang', emoji: '👐' },
     { id: 'deep-squat', name: 'Deep Squat', emoji: '🧎' },
+    { id: 'balance', name: 'Balance', emoji: '⚖️' },
     { id: 'back-walk', name: 'Back Walk', emoji: '🚶‍♂️' },
     { id: 'calf-raises', name: 'Calf Raises', emoji: '🦵' },
   ];
@@ -37,11 +38,11 @@
   const TYPE = Object.fromEntries(LOG_TYPES.map(t => [t.id, t]));
   const DISTANCE_TYPES = new Set(['run']);
   const DISTANCE_ONLY_TYPES = new Set(['back-walk']);
-  const DATE_ONLY_TYPES = new Set(['dead-hang', 'deep-squat']);
-  const NO_DURATION_TYPES = new Set(['dead-hang', 'deep-squat', 'back-walk', 'calf-raises']);
+  const DATE_ONLY_TYPES = new Set(['dead-hang', 'deep-squat', 'balance']);
+  const NO_DURATION_TYPES = new Set(['dead-hang', 'deep-squat', 'balance', 'back-walk', 'calf-raises']);
   const RELEASE_ONLY_TYPES = new Set(['cycle', 'core', 'grit', 'bodybalance', 'crosstrainer']);
   const WEIGHT_ONLY_TYPES = new Set(['weighted-walk', 'calf-raises']);
-  const NO_LIBRARY_TYPES = new Set(['cycle', 'core', 'grit', 'bodybalance', 'weighted-walk', 'crosstrainer', 'bodypump', 'bodypump-heavy', 'strength-dev', 'functional', 'dead-hang', 'deep-squat', 'back-walk', 'calf-raises']);
+  const NO_LIBRARY_TYPES = new Set(['cycle', 'core', 'grit', 'bodybalance', 'weighted-walk', 'crosstrainer', 'bodypump', 'bodypump-heavy', 'strength-dev', 'functional', 'dead-hang', 'deep-squat', 'balance', 'back-walk', 'calf-raises']);
   const PUMP_TYPES = new Set(['bodypump', 'bodypump-heavy']);
   const DEFAULT_LIFT_PBS = [];
   const DEFAULT_TRACKS = ['Warm-up', 'Squats', 'Chest', 'Back', 'Triceps', 'Biceps', 'Lunges', 'Shoulders'];
