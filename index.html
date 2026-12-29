@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="GymLog" />
+  <meta name="theme-color" content="#0b0f17" />
+  <title>GymLog — Workout Tracker</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="icon.svg" />
+  <link rel="apple-touch-icon" href="icon-180.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <button class="icon-btn hidden" id="btnBack" aria-label="Back">‹</button>
+      <h1 id="viewTitle">GymLog</h1>
+      <button class="icon-btn" id="btnTopAction" aria-label="Add">＋</button>
+    </header>
+
+    <main id="view" class="view"></main>
+
+    <nav class="tabbar">
+      <button data-tab="home" class="active"><span class="ti">🏠</span><span>Today</span></button>
+      <button data-tab="workouts"><span class="ti">📋</span><span>Workouts</span></button>
+      <button data-tab="pbs"><span class="ti">🏆</span><span>PBs &amp; Notices</span></button>
+      <button data-tab="history"><span class="ti">📅</span><span>History</span></button>
+      <button data-tab="more"><span class="ti">⚙️</span><span>More</span></button>
+    </nav>
+  </div>
+
+  <!-- Bottom sheet for forms -->
+  <div class="sheet-backdrop hidden" id="sheetBackdrop"></div>
+  <section class="sheet hidden" id="sheet" role="dialog" aria-modal="true">
+    <div class="sheet-head">
+      <button class="link-btn" id="sheetCancel">Cancel</button>
+      <h2 id="sheetTitle"></h2>
+      <button class="link-btn strong" id="sheetSave">Save</button>
+    </div>
+    <div class="sheet-body" id="sheetBody"></div>
+  </section>
+
+  <div class="toast hidden" id="toast"></div>
+
+  <script src="data/seed.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
